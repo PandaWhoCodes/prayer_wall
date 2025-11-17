@@ -1,0 +1,30 @@
+app = "prayer-wall"
+primary_region = "sin"
+
+[build]
+dockerfile = "Dockerfile"
+
+[env]
+PORT = "8080"
+
+[http_service]
+auto_start_machines = true
+auto_stop_machines = true
+force_https = true
+internal_port = 8_080
+min_machines_running = 0
+processes = [ "app" ]
+
+  [http_service.concurrency]
+  hard_limit = 25
+  soft_limit = 20
+  type = "requests"
+
+[[metrics]]
+path = "/metrics"
+port = 9_091
+
+[[vm]]
+cpu_kind = "shared"
+cpus = 1
+memory = "512mb"

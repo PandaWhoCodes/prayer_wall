@@ -1,0 +1,24 @@
+{
+  "name": "prayer_wall",
+  "version": "1.0.0",
+  "description": "Prayer wall",
+  "main": "test_prayer_click.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PandaWhoCodes/prayer_wall.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/PandaWhoCodes/prayer_wall/issues"
+  },
+  "homepage": "https://github.com/PandaWhoCodes/prayer_wall#readme",
+  "dependencies": {
+    "playwright": "^1.56.1"
+  }
+}
